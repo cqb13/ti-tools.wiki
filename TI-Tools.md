@@ -1,5 +1,3 @@
-# TI Tools
-
 TI Tools is a CLI tool designed for converting 8xp files (used by TI-83 and TI-84 calculators) to text files and vice versa. It also supports various other features for working with 8xp files.
 
 ## Acknowledgments
